@@ -5,13 +5,13 @@
 <line x1="50" y1="255.0" x2="875" y2="255.0" stroke="#2a2d45"/>
 <text x="40" y="259.0" text-anchor="end" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:11px" fill="#a9b1d6">0</text>
 <line x1="50" y1="205.0" x2="875" y2="205.0" stroke="#2a2d45"/>
-<text x="40" y="209.0" text-anchor="end" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:11px" fill="#a9b1d6">3</text>
+<text x="40" y="209.0" text-anchor="end" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:11px" fill="#a9b1d6">4</text>
 <line x1="50" y1="155.0" x2="875" y2="155.0" stroke="#2a2d45"/>
-<text x="40" y="159.0" text-anchor="end" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:11px" fill="#a9b1d6">6</text>
+<text x="40" y="159.0" text-anchor="end" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:11px" fill="#a9b1d6">8</text>
 <line x1="50" y1="105.0" x2="875" y2="105.0" stroke="#2a2d45"/>
-<text x="40" y="109.0" text-anchor="end" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:11px" fill="#a9b1d6">9</text>
+<text x="40" y="109.0" text-anchor="end" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:11px" fill="#a9b1d6">12</text>
 <line x1="50" y1="55.0" x2="875" y2="55.0" stroke="#2a2d45"/>
-<text x="40" y="59.0" text-anchor="end" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:11px" fill="#a9b1d6">12</text>
+<text x="40" y="59.0" text-anchor="end" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:11px" fill="#a9b1d6">16</text>
 <text x="50.0" y="275" text-anchor="middle" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:11px" fill="#a9b1d6">Nov 08</text>
 <text x="187.5" y="275" text-anchor="middle" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:11px" fill="#a9b1d6">Nov 13</text>
 <text x="325.0" y="275" text-anchor="middle" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:11px" fill="#a9b1d6">Nov 18</text>
@@ -19,16 +19,16 @@
 <text x="600.0" y="275" text-anchor="middle" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:11px" fill="#a9b1d6">Nov 28</text>
 <text x="737.5" y="275" text-anchor="middle" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:11px" fill="#a9b1d6">Dec 03</text>
 <text x="875.0" y="275" text-anchor="middle" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:11px" fill="#a9b1d6">Dec 08</text>
-<polygon points="50,255 50.0,238.3 77.5,255.0 105.0,255.0 132.5,255.0 160.0,255.0 187.5,255.0 215.0,255.0 242.5,255.0 270.0,255.0 297.5,255.0 325.0,255.0 352.5,255.0 380.0,255.0 407.5,255.0 435.0,255.0 462.5,255.0 490.0,255.0 517.5,255.0 545.0,255.0 572.5,255.0 600.0,255.0 627.5,255.0 655.0,255.0 682.5,255.0 710.0,255.0 737.5,255.0 765.0,255.0 792.5,255.0 820.0,255.0 847.5,255.0 875.0,105.0 875,255" fill="url(#fill)"/>
-<polyline points="50.0,238.3 77.5,255.0 105.0,255.0 132.5,255.0 160.0,255.0 187.5,255.0 215.0,255.0 242.5,255.0 270.0,255.0 297.5,255.0 325.0,255.0 352.5,255.0 380.0,255.0 407.5,255.0 435.0,255.0 462.5,255.0 490.0,255.0 517.5,255.0 545.0,255.0 572.5,255.0 600.0,255.0 627.5,255.0 655.0,255.0 682.5,255.0 710.0,255.0 737.5,255.0 765.0,255.0 792.5,255.0 820.0,255.0 847.5,255.0 875.0,105.0" fill="none" stroke="#bf91f3" stroke-width="2.5" stroke-linejoin="round"/>
-<circle cx="50.0" cy="238.3" r="3.5" fill="#38bdae"/>
+<polygon points="50,255 50.0,242.5 77.5,255.0 105.0,255.0 132.5,255.0 160.0,255.0 187.5,255.0 215.0,255.0 242.5,92.5 270.0,255.0 297.5,255.0 325.0,255.0 352.5,255.0 380.0,255.0 407.5,255.0 435.0,255.0 462.5,255.0 490.0,255.0 517.5,255.0 545.0,255.0 572.5,255.0 600.0,255.0 627.5,255.0 655.0,255.0 682.5,255.0 710.0,255.0 737.5,255.0 765.0,255.0 792.5,255.0 820.0,255.0 847.5,255.0 875.0,117.5 875,255" fill="url(#fill)"/>
+<polyline points="50.0,242.5 77.5,255.0 105.0,255.0 132.5,255.0 160.0,255.0 187.5,255.0 215.0,255.0 242.5,92.5 270.0,255.0 297.5,255.0 325.0,255.0 352.5,255.0 380.0,255.0 407.5,255.0 435.0,255.0 462.5,255.0 490.0,255.0 517.5,255.0 545.0,255.0 572.5,255.0 600.0,255.0 627.5,255.0 655.0,255.0 682.5,255.0 710.0,255.0 737.5,255.0 765.0,255.0 792.5,255.0 820.0,255.0 847.5,255.0 875.0,117.5" fill="none" stroke="#bf91f3" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="50.0" cy="242.5" r="3.5" fill="#38bdae"/>
 <circle cx="77.5" cy="255.0" r="3.5" fill="#38bdae"/>
 <circle cx="105.0" cy="255.0" r="3.5" fill="#38bdae"/>
 <circle cx="132.5" cy="255.0" r="3.5" fill="#38bdae"/>
 <circle cx="160.0" cy="255.0" r="3.5" fill="#38bdae"/>
 <circle cx="187.5" cy="255.0" r="3.5" fill="#38bdae"/>
 <circle cx="215.0" cy="255.0" r="3.5" fill="#38bdae"/>
-<circle cx="242.5" cy="255.0" r="3.5" fill="#38bdae"/>
+<circle cx="242.5" cy="92.5" r="3.5" fill="#38bdae"/>
 <circle cx="270.0" cy="255.0" r="3.5" fill="#38bdae"/>
 <circle cx="297.5" cy="255.0" r="3.5" fill="#38bdae"/>
 <circle cx="325.0" cy="255.0" r="3.5" fill="#38bdae"/>
@@ -51,5 +51,5 @@
 <circle cx="792.5" cy="255.0" r="3.5" fill="#38bdae"/>
 <circle cx="820.0" cy="255.0" r="3.5" fill="#38bdae"/>
 <circle cx="847.5" cy="255.0" r="3.5" fill="#38bdae"/>
-<circle cx="875.0" cy="105.0" r="3.5" fill="#38bdae"/>
+<circle cx="875.0" cy="117.5" r="3.5" fill="#38bdae"/>
 </svg>
