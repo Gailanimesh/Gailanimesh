@@ -101,8 +101,8 @@ object GailAnimesh {
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Gailanimesh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gailanimesh&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img height="190" src="./assets/stats.svg" alt="GitHub stats" />
+  <img height="190" src="./assets/top-langs.svg" alt="Most used languages" />
 </p>
 
 <p align="center">
@@ -110,7 +110,7 @@ object GailAnimesh {
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Gailanimesh&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
+  <img width="100%" src="./assets/activity.svg" alt="Contributions over the last 31 days" />
 </p>
 
 <!-- Footer -->
