@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="220" viewBox="0 0 440 220">
+<rect x="0.5" y="0.5" width="439" height="219" rx="10" fill="#1a1b27" stroke="#2a2d45"/>
+<text x="25" y="38" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:18px;font-weight:600" fill="#70a5fd">Gail Animesh K's GitHub stats</text>
+<text x="25" y="74" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:14px" fill="#bf91f3">★</text>
+<text x="48" y="74" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:14px;font-weight:600" fill="#38bdae">Total stars:</text>
+<text x="410" y="74" text-anchor="end" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:14px;font-weight:700" fill="#a9b1d6">1</text>
+<text x="25" y="99" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:14px" fill="#bf91f3">⬆</text>
+<text x="48" y="99" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:14px;font-weight:600" fill="#38bdae">Commits (last year):</text>
+<text x="410" y="99" text-anchor="end" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:14px;font-weight:700" fill="#a9b1d6">173</text>
+<text x="25" y="124" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:14px" fill="#bf91f3">⇅</text>
+<text x="48" y="124" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:14px;font-weight:600" fill="#38bdae">Pull requests:</text>
+<text x="410" y="124" text-anchor="end" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:14px;font-weight:700" fill="#a9b1d6">10</text>
+<text x="25" y="149" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:14px" fill="#bf91f3">!</text>
+<text x="48" y="149" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:14px;font-weight:600" fill="#38bdae">Issues:</text>
+<text x="410" y="149" text-anchor="end" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:14px;font-weight:700" fill="#a9b1d6">1</text>
+<text x="25" y="174" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:14px" fill="#bf91f3">▦</text>
+<text x="48" y="174" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:14px;font-weight:600" fill="#38bdae">Public repos:</text>
+<text x="410" y="174" text-anchor="end" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:14px;font-weight:700" fill="#a9b1d6">22</text>
+<text x="25" y="199" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:14px" fill="#bf91f3">◉</text>
+<text x="48" y="199" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:14px;font-weight:600" fill="#38bdae">Contributions (last year):</text>
+<text x="410" y="199" text-anchor="end" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;font-size:14px;font-weight:700" fill="#a9b1d6">191</text>
+</svg>
