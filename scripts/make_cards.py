@@ -195,6 +195,16 @@ def main():
         with open(os.path.join(OUT, name), "w", encoding="utf-8", newline="\n") as f:
             f.write(svg)
         print("wrote", name)
+    # Data for a shields.io endpoint badge, so the README's repo count stays current.
+    badge = {
+        "schemaVersion": 1,
+        "label": "repos",
+        "message": str(user["repositories"]["totalCount"]),
+        "color": "ff8906",
+    }
+    with open(os.path.join(OUT, "repos-badge.json"), "w", encoding="utf-8", newline="\n") as f:
+        json.dump(badge, f)
+    print("wrote repos-badge.json")
 
 
 if __name__ == "__main__":
